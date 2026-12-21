@@ -75,7 +75,7 @@ admin.site.register(Car, CarAdmin)
 
 ## OUTPUT
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b5f4a557-5df2-4563-b022-6d4bfc6d3ddd" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/15e52f16-a5f6-499b-8312-691e50a71664" />
 
 
 ## RESULT
