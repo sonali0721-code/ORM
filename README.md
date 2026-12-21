@@ -23,7 +23,7 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
-
+```
 from django.db import models
 from django.contrib import admin
 
@@ -71,7 +71,7 @@ from django.contrib import admin
 from .models import Car,CarAdmin
 
 admin.site.register(Car, CarAdmin)
-
+```
 
 ## OUTPUT
 
